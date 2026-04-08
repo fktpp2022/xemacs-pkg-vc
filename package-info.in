@@ -1,0 +1,19 @@
+(vc
+  (standards-version 1.1
+   version VERSION
+   author-version AUTHOR_VERSION
+   date DATE
+   build-date BUILD_DATE
+   maintainer MAINTAINER
+   distribution xemacs
+   priority low
+   category CATEGORY
+   dump nil
+   description "Version Control for Free systems."
+   filename FILENAME
+   md5sum MD5SUM
+   size SIZE
+   provides (vc vc-hooks vc-arch vc-cvs vc-git vc-mcvs vc-rcs vc-sccs vc-svn mercurial vc-xemacs log-edit)
+   requires (REQUIRES)
+   type regular
+))
